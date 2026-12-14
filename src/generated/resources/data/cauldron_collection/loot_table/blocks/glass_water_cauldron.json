@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": "minecraft:tool/can_silk_touch",
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cauldron_collection:glass_cauldron"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "cauldron_collection:blocks/glass_water_cauldron"
+}

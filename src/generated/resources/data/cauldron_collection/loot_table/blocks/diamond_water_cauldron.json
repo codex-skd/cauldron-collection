@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cauldron_collection:diamond_cauldron"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "cauldron_collection:blocks/diamond_water_cauldron"
+}

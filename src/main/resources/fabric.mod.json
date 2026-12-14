@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "cauldron_collection",
+	"version": "${version}",
+	"name": "Cauldron Collection",
+	"description": "Cauldrons made of many materials. A port of More Cauldrons by Mrbysco.",
+	"icon": "assets/cauldron_collection/icon.png",
+	"authors": [
+		"Stalking Dragons",
+		"Mrbysco"
+	],
+	"contact": {
+		"issues": "https://github.com/codex-skd/cauldron-collection/issues"
+	},
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.skd.cauldroncollection.CauldronCollection"
+		],
+		"client": [
+			"com.skd.cauldroncollection.client.CauldronCollectionClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
